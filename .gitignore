@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*_test.png
+*_test.gonbe
+*.tmp
